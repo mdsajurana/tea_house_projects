@@ -13,13 +13,93 @@
 
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font awesome CDN -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- costom classes -->
+
+    <style type="text/tailwindcss">
+        @theme {
+        --color-clifford: #da373d;
+        --color-primary: #E76F51;
+        --color-dark-3: rgba(119, 119, 119, 1);
+      }
+    </style>
 </head>
 
-<body>
-    <header class="bg">
+<body class="manrope-font max-sm:ml-3 max-sm:mr-3">
+    <header class="container mx-auto">
+        <!-- nav bar -->
 
+        <nav>
+            <div class="navbar bg-base-100 shadow-sm">
+                <div class="flex-1">
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h8m-8 6h16" />
+                            </svg>
+                        </div>
+                        <ul tabindex="-1"
+                            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                            <li><a>Home</a></li>
+                            <li><a>Shop</a></li>
+                            <li><a>News</a></li>
+                            <li><a>Contact</a></li>
+                        </ul>
+                    </div>
+                    <a class="btn btn-ghost text-[35px] font-bold">Tea <span class="text-[#E76F51]">House</span></a>
+                </div>
+                <div class="navbar-center hidden lg:flex">
+                    <ul class="menu menu-horizontal px-1">
+                        <li><a>Home</a></li>
+                        <li><a>Shop</a></li>
+                        <li><a>News</a></li>
+                        <li><a>Contact</a></li>
+                    </ul>
+                </div>
+                <div class="">
+                    <a
+                        class="btn bg-white hover:bg-[#E76F51] text-[#E76F51] hover:text-white pl-10 pr-10 border-[#E76F51]">Login</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="hero min-h-screen">
+            <div class="hero-content max-sm:flex-col flex gap-6 md:gap-28">
+
+                <div class="max-sm:z-0">
+                    <h1 class="text-6xl font-bold">
+                        It's good <br>
+                        tea time at The <br>
+                        Tea House</h1>
+                    <p class="py-6 text-dark-3">
+                        Tea and Botanical Solutions Supplier Give Optimum <br>Satisfaction To Your Taste Buds.
+                    </p>
+                    <button
+                        class="btn bg-white hover:bg-[#E76F51] text-[#E76F51] hover:text-white border-[#E76F51]">Explore
+                        More</button>
+                </div>
+                <div class="max-sm:z-10">
+                    <img src="images/banner.png" class="max-w-sm" />
+                    <div class="flex items-center gap-4 w-60 drop-shadow-lg bg-white p-5 -mt-13 -ml-4">
+                        <i class="fa-solid fa-star text-[35px] text-amber-400"></i>
+                        <div>
+                            <h3 class="font-bold text-[30px]">5.00</h3>
+                            <p class="text-dark-3">Trust Pilot Ratings</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </header>
-    <main>
+    <main class="container mx-auto">
 
     </main>
     <footer>
